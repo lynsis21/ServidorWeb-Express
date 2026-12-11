@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Servidor web con Express</title>
+  <link rel="stylesheet" href="/estilos.css">
+</head>
+<body>
+  <header>
+    <h1>Servidor web con Express</h1>
+    <p>Node.js + Express, con seguridad, validación y pruebas.</p>
+  </header>
+
+  <main>
+    <section class="tarjeta">
+      <h2>Estado del servidor</h2>
+      <p id="estado">Consultando...</p>
+    </section>
+
+    <section class="tarjeta">
+      <h2>Notas</h2>
+      <p class="ayuda">Esta página usa la API del servidor: <code>GET</code>, <code>POST</code> y <code>DELETE</code> sobre <code>/api/notas</code>.</p>
+
+      <form id="formulario">
+        <label for="titulo">Título</label>
+        <input id="titulo" name="titulo" maxlength="100" required>
+
+        <label for="texto">Texto</label>
+        <textarea id="texto" name="texto" rows="3" maxlength="2000"></textarea>
+
+        <button type="submit">Agregar nota</button>
+        <p id="mensaje" role="alert"></p>
+      </form>
+
+      <ul id="lista"></ul>
+    </section>
+  </main>
+
+  <script src="/app.js"></script>
+</body>
+</html>
